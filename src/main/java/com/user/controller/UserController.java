@@ -24,6 +24,11 @@ public class UserController {
 	@Autowired
 	private UserService userService;
 	
+	/**
+	 * API to store user data.
+	 * @param userDto
+	 * @return ResponseEntity
+	 */
 	@PostMapping("/users")
 	public ResponseEntity<UserDto> createUser(@RequestBody UserDto userDto){
 		UserDto savedUser = userService.createUser(userDto);

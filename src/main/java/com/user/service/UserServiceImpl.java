@@ -21,6 +21,9 @@ public class UserServiceImpl implements UserService {
 	@Autowired
 	private ModelMapper modelMapper;
 
+	/**
+	 * Code to create user data.
+	 */
 	@Override
 	public UserDto createUser(UserDto userDto) {
 		//convert UserDto into User entity
